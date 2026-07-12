@@ -1,0 +1,32 @@
+{
+  "app_name": "IRON VISION",
+  "user_name": "SHIVAM SINGH",
+  "camera_index": 0,
+  "camera_width": 960,
+  "camera_height": 540,
+  "camera_fps": 30,
+  "controls_armed": false,
+  "gesture_control_enabled": true,
+  "air_mouse_enabled": false,
+  "require_face_authorization": false,
+  "power_actions_enabled": false,
+  "gesture_cooldown_seconds": 1.2,
+  "face_similarity_threshold": 0.42,
+  "gesture_actions": {
+    "Open_Palm": "play_pause",
+    "Closed_Fist": "mute",
+    "Thumb_Up": "volume_up",
+    "Thumb_Down": "volume_down",
+    "Victory": "screenshot",
+    "ILoveYou": "show_desktop",
+    "Swipe_Left": "previous_track",
+    "Swipe_Right": "next_track"
+  },
+  "applications": {
+    "VS Code": "code",
+    "Chrome": "chrome",
+    "Notepad": "notepad",
+    "Calculator": "calc",
+    "File Explorer": "explorer"
+  }
+}

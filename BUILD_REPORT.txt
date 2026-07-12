@@ -1,0 +1,21 @@
+IRON VISION v1.0.0 BUILD REPORT
+===============================
+
+Build date: 2026-07-12
+Target: Windows 10/11, Python 3.11 or 3.12
+
+Validation completed:
+- Python source compilation: PASS
+- Configuration JSON validation: PASS
+- Unit tests: PASS (5 tests)
+- Safety defaults: gestures disarmed, power actions disabled
+
+Model packaging:
+- Computer-vision binary models are downloaded and validated by setup_models.py
+  during install_windows.bat.
+- The app can still open without models, but gesture and face inference remain
+  unavailable until model setup completes.
+
+Test output:
+.....                                                                    [100%]
+5 passed in 0.09s

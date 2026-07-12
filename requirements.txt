@@ -1,0 +1,11 @@
+customtkinter==5.2.2
+opencv-contrib-python>=4.10,<5
+mediapipe>=0.10.30,<0.11
+Pillow>=10.4,<12
+psutil>=6.0,<8
+pyautogui>=0.9.54,<1
+screen-brightness-control>=0.24,<1
+SpeechRecognition>=3.10,<4
+sounddevice>=0.5,<1
+requests>=2.32,<3
+numpy>=1.26,<3

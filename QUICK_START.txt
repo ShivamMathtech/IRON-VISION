@@ -1,0 +1,20 @@
+IRON VISION QUICK START
+=======================
+
+1. Install Python 3.11 or Python 3.12.
+2. Double-click install_windows.bat.
+3. Double-click run_windows.bat.
+4. Open Face Control and enroll your face (optional).
+5. Click ARM CONTROLS before using gestures.
+6. Open Gesture Control to enable Air Mouse.
+
+Default gestures:
+Open Palm = Play/Pause
+Closed Fist = Mute
+Thumb Up/Down = Volume
+Victory = Screenshot
+I Love You = Show Desktop
+Swipe Left/Right = Previous/Next track
+Pointing Up + pinch = Air mouse + click
+
+Shutdown/restart remain disabled until enabled in Settings.

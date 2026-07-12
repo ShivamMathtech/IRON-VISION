@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+logs/*.log
+screenshots/*.png
+models/*.onnx
+models/*.task
+config/user_config.json
+face_profile.npy
+face_profile.json
